@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OSCAR Coaching Model – Courageous Conversations</title>
+<style>
+body {font-family: Arial, sans-serif; background:#FFFFFF; color:#161617;}
+.container {
+  width:680px;
+  height:600px;
+  background:#f2f2f2;
+  padding:20px;
+  box-sizing:border-box;
+  overflow-y:auto;
+}
+h1 {color:#08093E; font-size:20px;}
+.accordion {
+  background:#0A0c4F;
+  color:#FFFFFF;
+  cursor:pointer;
+  padding:14px;
+  margin-top:10px;
+  border:none;
+  width:100%;
+  text-align:left;
+  font-size:15px;
+}
+.accordion:after {content:'+'; float:right;}
+.accordion.active:after {content:'−';}
+.panel {
+  display:none;
+  padding:12px;
+  background:#FFFFFF;
+  border-left:4px solid #12195B;
+}
+.panel h3 {color:#12195B; margin-top:10px;}
+.panel p {font-size:14px;}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Using the OSCAR Coaching Model for Courageous Conversations</h1>
+<p>The OSCAR model provides a clear and structured way to guide constructive conversations when addressing challenging behaviour or performance issues.</p>
+
+<button class="accordion">Scenario 1: Addressing Microaggression (John)</button>
+<div class="panel">
+<h3>Outcome</h3><p>Be clear that the outcome is respectful and inclusive behaviour within the team.</p>
+<h3>Situation</h3><p>Describe the specific behaviour observed during John’s interactions with Andrew.</p>
+<h3>Choices</h3><p>Discuss choices John has when interacting with new team members.</p>
+<h3>Actions</h3><p>Agree on concrete actions John will take to communicate respectfully.</p>
+<h3>Review</h3><p>Set a time to review progress and reinforce expectations.</p>
+</div>
+
+<button class="accordion">Scenario 2: Missed Deadlines (Jasmine)</button>
+<div class="panel">
+<h3>Outcome</h3><p>Ensure deadlines are met so team workflows are not disrupted.</p>
+<h3>Situation</h3><p>Outline how missed deadlines have impacted other team members.</p>
+<h3>Choices</h3><p>Explore options Jasmine has for managing workload and time.</p>
+<h3>Actions</h3><p>Agree on clear actions such as planning tools or status updates.</p>
+<h3>Review</h3><p>Review progress at an agreed time and adjust actions if required.</p>
+</div>
+
+<button class="accordion">Scenario 3: Interrupting in Meetings (Janice)</button>
+<div class="panel">
+<h3>Outcome</h3><p>Create respectful meetings where all voices can be heard.</p>
+<h3>Situation</h3><p>Refer to the board meeting and the impact of interruptions.</p>
+<h3>Choices</h3><p>Discuss choices Janice has for contributing without interrupting.</p>
+<h3>Actions</h3><p>Agree on behaviours such as waiting to be invited to speak.</p>
+<h3>Review</h3><p>Review behaviour at the next meeting and provide feedback.</p>
+</div>
+</div>
+<script>
+var acc = document.getElementsByClassName('accordion');
+for (var i = 0; i < acc.length; i++) {
+  acc[i].addEventListener('click', function() {
+    this.classList.toggle('active');
+    var panel = this.nextElementSibling;
+    panel.style.display = panel.style.display === 'block' ? 'none' : 'block';
+  });
+}
+</script>
+</body>
+</html>
